@@ -1,5 +1,16 @@
 # Changelog
 
+## [6.0.4](https://github.com/RareFormLabs/vue3-gettext/compare/vue3-gettext-v6.0.3...vue3-gettext-v6.0.4) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @earendil-works/pi-ai to ^1.6.0 ([#402](https://github.com/RareFormLabs/vue3-gettext/issues/402)) ([d2dcde3](https://github.com/RareFormLabs/vue3-gettext/commit/d2dcde3e73ecf55670deea47ac611e8773063d1a))
+* **deps:** update dependency @earendil-works/pi-ai to ^1.6.1 ([#409](https://github.com/RareFormLabs/vue3-gettext/issues/409)) ([da94563](https://github.com/RareFormLabs/vue3-gettext/commit/da94563dc9810f37a5a9588b8de7f1d1a5ee562c))
+* **deps:** update dependency @earendil-works/pi-ai to ^1.7.0 ([#412](https://github.com/RareFormLabs/vue3-gettext/issues/412)) ([a61d0ce](https://github.com/RareFormLabs/vue3-gettext/commit/a61d0ce596b17ebfab33d9b0d38effe30facd5c7))
+* **deps:** update dependency glob to ^14.0.6 ([#393](https://github.com/RareFormLabs/vue3-gettext/issues/393)) ([effb3e3](https://github.com/RareFormLabs/vue3-gettext/commit/effb3e37b574bd1a998c33c2a369a875b541558d))
+* **deps:** update dependency lilconfig to ^3.1.5 ([#387](https://github.com/RareFormLabs/vue3-gettext/issues/387)) ([2ec432a](https://github.com/RareFormLabs/vue3-gettext/commit/2ec432adce29f4d0694b9cb999000f7fb177bc91))
+
 ## [6.0.3](https://github.com/RareFormLabs/vue3-gettext/compare/vue3-gettext-v6.0.2...vue3-gettext-v6.0.3) (2026-11-16)
 
 
